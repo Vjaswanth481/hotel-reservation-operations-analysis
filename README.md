@@ -67,6 +67,3 @@ Created as a Data Analytics project using Microsoft Power BI.
 
 **Project Name:** Hotel Reservation Operations Analysi
 
----
-
-⭐ If you find this project useful, feel free to explore the repository!
